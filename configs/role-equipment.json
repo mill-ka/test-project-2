@@ -48,9 +48,7 @@
     "usageCooldown": null,
     "baseAttachment": null,
     "chargedAttachment": null,
-    "paramsModifiers": {
-      "criminalRespectMultiplier": 1
-    }
+    "paramsModifiers": null
   },
   {
     "id": "criminal_test_eq_mul_on_kill_policeman_action",
