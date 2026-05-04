@@ -22,9 +22,8 @@
     "usageCooldown": null,
     "baseAttachment": null,
     "chargedAttachment": null,
-    "paramsModifiers": {
-      "criminalRespectMultiplier": 0.3
-    }
+    "paramsModifiers": null,
+    "criminalRespectMultiplier": null
   },
   {
     "id": "criminal_test_eq_mul_1x",
