@@ -1,59 +1,5 @@
 [
   {
-    "id": "criminal_test_eq_mul_03x",
-    "role": "Criminal",
-    "price": 1000,
-    "isAttackBlocked": false,
-    "isAimingRequired": false,
-    "isAimingBlockedInVehicle": false,
-    "isRechargeable": false,
-    "requirements": {
-      "level": null,
-      "upgrade": null,
-      "gang": null
-    },
-    "nameLocalizationKey": "role_equipment.items.criminal_test_eq_mul_03x.name",
-    "descriptionLocalizationKey": "role_equipment.items.criminal_test_eq_mul_03x.description",
-    "iconName": null,
-    "useActionId": null,
-    "chargeActionId": null,
-    "initialUsages": null,
-    "maxUsages": 100,
-    "usageCooldown": null,
-    "baseAttachment": null,
-    "chargedAttachment": null,
-    "paramsModifiers": {
-      "criminalRespectMultiplier": 0.3
-    }
-  },
-  {
-    "id": "criminal_test_eq_mul_1x",
-    "role": "Criminal",
-    "price": 1000,
-    "isAttackBlocked": false,
-    "isAimingRequired": false,
-    "isAimingBlockedInVehicle": false,
-    "isRechargeable": false,
-    "requirements": {
-      "level": null,
-      "upgrade": null,
-      "gang": null
-    },
-    "nameLocalizationKey": "role_equipment.items.criminal_test_eq_mul_1x.name",
-    "descriptionLocalizationKey": "role_equipment.items.criminal_test_eq_mul_1x.description",
-    "iconName": null,
-    "useActionId": null,
-    "chargeActionId": null,
-    "initialUsages": null,
-    "maxUsages": 100,
-    "usageCooldown": null,
-    "baseAttachment": null,
-    "chargedAttachment": null,
-    "paramsModifiers": {
-      "criminalRespectMultiplier": 1
-    }
-  },
-  {
     "id": "criminal_test_eq_mul_on_kill_policeman_action",
     "role": "Criminal",
     "price": 1000,
