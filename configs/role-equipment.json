@@ -2,7 +2,7 @@
   {
     "id": "criminal_test_eq_mul_on_kill_policeman_action",
     "role": "Criminal",
-    "price": 1000,
+    "price": 1200,
     "isAttackBlocked": false,
     "isAimingRequired": false,
     "isAimingBlockedInVehicle": false,
